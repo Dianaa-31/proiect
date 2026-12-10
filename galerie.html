@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Galeria Mâini Pricepute: tablouri în relief, pictură și modelaj, cu fotografia originală și cea editată.">
+  <title>Galerie - Mâini Pricepute</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <a href="index.html" class="logo">Mâini Pricepute</a>
+    <button class="hamburger" aria-label="Deschide meniul" aria-expanded="false" aria-controls="meniu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="meniu">
+      <ul>
+        <li><a href="index.html">Acasă</a></li>
+        <li><a href="galerie.html" class="activ" aria-current="page">Galerie</a></li>
+        <li><a href="atelier.html">Atelier</a></li>
+        <li><a href="despre.html">Despre noi</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="titlu-pagina">
+    <div class="container">
+      <h1>Galerie</h1>
+      <p>Fiecare fotografie poate fi văzută în varianta originală și în cea editată. Apasă pe imagine ca s-o vezi mai mare.</p>
+    </div>
+  </section>
+
+  <section class="sectiune">
+    <div class="container">
+      <div class="filtre">
+        <button class="filtru activ" data-filtru="toate">Toate</button>
+        <button class="filtru" data-filtru="relief">Tablouri în relief</button>
+        <button class="filtru" data-filtru="pictura">Pictură</button>
+        <button class="filtru" data-filtru="modelaj">Modelaj</button>
+      </div>
+
+      <div class="galerie">
+        <figure data-categorie="relief">
+          <img src="images/editate/diana-1.jpg" alt="Tablou în relief cu o țestoasă turcoaz, scoici și accente aurii" loading="lazy" width="1400" height="1400">
+          <figcaption>
+            <strong>Țestoasa</strong>
+            <p class="autor">Autor: Diana Nicoleta Bacila</p>
+            <p>Tabloul iese din pânză: carapacea are muchii aurii, iar pe nisip sunt două scoici.</p>
+            <p class="tehnica">Tehnica de prelucrare: Decupare de pe fundalul original, fundal nou cu degrade (Gradient Fill), umbră (Drop Shadow) și filtru de culoare (Photo Filter)</p>
+            <button class="btn btn-mic btn-original">Vezi originalul</button>
+          </figcaption>
+        </figure>
+
+        <figure data-categorie="pictura">
+          <img src="images/editate/diana-2.jpg" alt="Ou decorativ cu urechi de iepure, pictat cu spice de grâu" loading="lazy" width="1400" height="1400">
+          <figcaption>
+            <strong>România, te iubesc</strong>
+            <p class="autor">Autor: Diana Nicoleta Bacila</p>
+            <p>Ou decorativ cu urechi de iepure, cu un lan de grâu pictat în interior.</p>
+            <p class="tehnica">Tehnica de prelucrare: Decupare de pe fundalul original, fundal nou cu degrade (Gradient Fill), umbră (Drop Shadow) și filtru de culoare (Photo Filter)</p>
+            <button class="btn btn-mic btn-original">Vezi originalul</button>
+          </figcaption>
+        </figure>
+
+        <figure data-categorie="modelaj">
+          <img src="images/editate/diana-3.jpg" alt="Floare modelată manual, nevopsită" loading="lazy" width="1400" height="1400">
+          <figcaption>
+            <strong>Floare de hibiscus</strong>
+            <p class="autor">Autor: Diana Nicoleta Bacila</p>
+            <p>Petale modelate una câte una, cu nervuri, lăsate în culoarea naturală.</p>
+            <p class="tehnica">Tehnica de prelucrare: Decupare de pe fundalul original, fundal nou cu degrade (Gradient Fill), umbră (Drop Shadow) și filtru de culoare (Photo Filter)</p>
+            <button class="btn btn-mic btn-original">Vezi originalul</button>
+          </figcaption>
+        </figure>
+
+        <figure data-categorie="modelaj">
+          <img src="images/editate/iulia-1.jpg" alt="Inimă modelată manual, cu margini răsucite în albastru și roșu" loading="lazy" width="1400" height="1400">
+          <figcaption>
+            <strong>Inimă cu lună</strong>
+            <p class="autor">Autor: Iulia Elena Beceanu</p>
+            <p>Inimă cu margini răsucite, puncte colorate și o lună mică în interior.</p>
+            <p class="tehnica">Tehnica de prelucrare: Decupare de pe fundalul original, fundal nou cu degrade (Gradient Fill), umbră (Drop Shadow) și filtru de culoare (Photo Filter)</p>
+            <button class="btn btn-mic btn-original">Vezi originalul</button>
+          </figcaption>
+        </figure>
+
+        <figure data-categorie="pictura">
+          <img src="images/editate/iulia-2.jpg" alt="Tablou cu margarete, flori de câmp și fluturi albaștri" loading="lazy" width="1400" height="1400">
+          <figcaption>
+            <strong>Pajiște cu fluturi</strong>
+            <p class="autor">Autor: Iulia Elena Beceanu</p>
+            <p>Margarete, flori de câmp și trei fluturi pe un cer lila.</p>
+            <p class="tehnica">Tehnica de prelucrare: Decupare de pe fundalul original, fundal nou cu degrade (Gradient Fill), umbră (Drop Shadow) și filtru de culoare (Photo Filter)</p>
+            <button class="btn btn-mic btn-original">Vezi originalul</button>
+          </figcaption>
+        </figure>
+
+        <figure data-categorie="relief">
+          <img src="images/editate/iulia-3.jpg" alt="Tablou alb în relief cu doi fluturi și urme aurii" loading="lazy" width="1400" height="1400">
+          <figcaption>
+            <strong>Fluturi albi</strong>
+            <p class="autor">Autor: Iulia Elena Beceanu</p>
+            <p>Doi fluturi în relief, alb pe alb, cu urme aurii și maronii.</p>
+            <p class="tehnica">Tehnica de prelucrare: Decupare de pe fundalul original, fundal nou cu degrade (Gradient Fill), umbră (Drop Shadow) și filtru de culoare (Photo Filter)</p>
+            <button class="btn btn-mic btn-original">Vezi originalul</button>
+          </figcaption>
+        </figure>
+
+        <figure data-categorie="relief">
+          <img src="images/editate/maria-1.jpg" alt="Tablou negru cu un drapaj auriu în relief" loading="lazy" width="1400" height="1400">
+          <figcaption>
+            <strong>Drapaj auriu</strong>
+            <p class="autor">Autor: Maria Adriana Barna</p>
+            <p>Un drapaj auriu care traversează pânza neagră pe diagonală.</p>
+            <p class="tehnica">Tehnica de prelucrare: Decupare de pe fundalul original, fundal nou cu degrade (Gradient Fill), umbră (Drop Shadow) și filtru de culoare (Photo Filter)</p>
+            <button class="btn btn-mic btn-original">Vezi originalul</button>
+          </figcaption>
+        </figure>
+
+        <figure data-categorie="relief">
+          <img src="images/editate/maria-2.jpg" alt="Tablou în relief cu un trandafir roz" loading="lazy" width="1400" height="1400">
+          <figcaption>
+            <strong>Trandafir</strong>
+            <p class="autor">Autor: Maria Adriana Barna</p>
+            <p>Un trandafir roz cu petale groase, întins până la marginea pânzei.</p>
+            <p class="tehnica">Tehnica de prelucrare: Decupare de pe fundalul original, fundal nou cu degrade (Gradient Fill), umbră (Drop Shadow) și filtru de culoare (Photo Filter)</p>
+            <button class="btn btn-mic btn-original">Vezi originalul</button>
+          </figcaption>
+        </figure>
+
+        <figure data-categorie="relief">
+          <img src="images/editate/maria-3.jpg" alt="Tablou în relief cu valuri și nisip auriu" loading="lazy" width="1400" height="1400">
+          <figcaption>
+            <strong>Malul mării</strong>
+            <p class="autor">Autor: Maria Adriana Barna</p>
+            <p>Valuri cu spumă albă în relief, lângă un mal de nisip auriu.</p>
+            <p class="tehnica">Tehnica de prelucrare: Decupare de pe fundalul original, fundal nou cu degrade (Gradient Fill), umbră (Drop Shadow) și filtru de culoare (Photo Filter)</p>
+            <button class="btn btn-mic btn-original">Vezi originalul</button>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Imagine mărită">
+  <button class="lb-inchide" aria-label="Închide">&times;</button>
+  <button class="lb-stanga" aria-label="Imaginea anterioară">&lsaquo;</button>
+  <img src="" alt="">
+  <p></p>
+  <button class="lb-dreapta" aria-label="Imaginea următoare">&rsaquo;</button>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <p>© 2026 Mâini Pricepute — proiect realizat de Diana Nicoleta Bacila, Iulia Elena Beceanu și Maria Adriana Barna</p>
+    <p><a href="despre.html">Despre noi</a></p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

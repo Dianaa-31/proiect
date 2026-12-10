@@ -1,0 +1,691 @@
+:root {
+  --crem: #f6efe6;
+  --bej: #ede2d3;
+  --maro: #6b4f3a;
+  --teracota: #c07a52;
+  --salvie: #8a9a7b;
+  --text: #3b2f2a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Nunito", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--crem);
+}
+
+h1, h2, h3 {
+  font-family: "Playfair Display", Georgia, serif;
+  color: var(--maro);
+  line-height: 1.25;
+  margin: 0 0 0.6rem;
+}
+
+h1 { font-size: 2rem; }
+h2 { font-size: 1.6rem; }
+h3 { font-size: 1.2rem; }
+
+p {
+  margin: 0 0 1rem;
+}
+
+a {
+  color: var(--teracota);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  width: 100%;
+  padding: 0 1rem;
+  margin: 0 auto;
+}
+
+.sectiune {
+  padding: 2.5rem 0;
+}
+
+.sectiune.bej {
+  background: var(--bej);
+}
+
+.titlu-sectiune {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+/* antet si meniu */
+.header {
+  background: var(--maro);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.header .container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 0.7rem;
+  padding-bottom: 0.7rem;
+}
+
+.logo {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.4rem;
+  color: var(--crem);
+  text-decoration: none;
+}
+
+.hamburger {
+  background: none;
+  border: 1px solid var(--crem);
+  border-radius: 4px;
+  padding: 0.4rem 0.6rem;
+  cursor: pointer;
+}
+
+.hamburger span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--crem);
+  margin: 4px 0;
+}
+
+.nav {
+  display: none;
+  width: 100%;
+  margin-top: 0.6rem;
+}
+
+.nav.deschis {
+  display: block;
+}
+
+.nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav a {
+  display: block;
+  padding: 0.6rem 0.5rem;
+  color: var(--crem);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(246, 239, 230, 0.2);
+}
+
+.nav a:hover {
+  color: var(--bej);
+}
+
+.nav a.activ {
+  background: var(--teracota);
+  border-radius: 4px;
+  color: #fff;
+}
+
+/* butoane */
+.btn {
+  display: inline-block;
+  background: var(--teracota);
+  color: #fff;
+  border: 2px solid var(--teracota);
+  border-radius: 25px;
+  padding: 0.6rem 1.5rem;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--maro);
+  border-color: var(--maro);
+}
+
+.btn-mic {
+  font-size: 0.85rem;
+  padding: 0.3rem 0.9rem;
+  background: transparent;
+  color: var(--maro);
+  border-color: var(--salvie);
+}
+
+.btn-mic:hover {
+  background: var(--salvie);
+  border-color: var(--salvie);
+  color: #fff;
+}
+
+/* hero */
+.hero {
+  background: var(--bej);
+  padding: 2rem 0;
+}
+
+.hero .container {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.hero img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(59, 47, 42, 0.2);
+}
+
+.hero p {
+  font-size: 1.1rem;
+}
+
+/* carduri */
+.carduri {
+  display: grid;
+  gap: 1rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.2rem;
+  border-top: 4px solid var(--salvie);
+  box-shadow: 0 2px 8px rgba(59, 47, 42, 0.1);
+}
+
+.card p {
+  margin-bottom: 0;
+}
+
+.card-poza img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 0.8rem;
+}
+
+.previzualizare {
+  display: grid;
+  gap: 1rem;
+}
+
+.previzualizare figure {
+  margin: 0;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(59, 47, 42, 0.1);
+}
+
+.previzualizare img {
+  width: 100%;
+}
+
+.previzualizare figcaption {
+  padding: 0.7rem 1rem;
+  font-weight: 600;
+  color: var(--maro);
+}
+
+.centrat {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.teaser {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* pagini interioare */
+.titlu-pagina {
+  background: var(--bej);
+  padding: 2rem 0;
+  text-align: center;
+}
+
+.titlu-pagina p {
+  margin: 0 auto;
+  max-width: 600px;
+}
+
+/* galerie */
+.filtre {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.filtru {
+  background: #fff;
+  color: var(--maro);
+  border: 2px solid var(--salvie);
+  border-radius: 20px;
+  padding: 0.3rem 1rem;
+  font-family: inherit;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.filtru.activ {
+  background: var(--salvie);
+  color: #fff;
+}
+
+.galerie {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.2rem;
+}
+
+.galerie figure {
+  margin: 0;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(59, 47, 42, 0.1);
+}
+
+.galerie figure.ascuns {
+  display: none;
+}
+
+.galerie img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  background: var(--bej);
+  cursor: pointer;
+}
+
+.galerie figcaption {
+  padding: 0.8rem 1rem 1rem;
+  font-size: 0.95rem;
+}
+
+.galerie figcaption strong {
+  display: block;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.1rem;
+  color: var(--maro);
+}
+
+.galerie figcaption p {
+  margin: 0.2rem 0;
+}
+
+.galerie .btn {
+  margin-top: 0.5rem;
+}
+
+/* lightbox */
+.lightbox {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(30, 22, 18, 0.9);
+  z-index: 100;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 3rem 1rem 1rem;
+}
+
+.lightbox.deschis {
+  display: flex;
+}
+
+.lightbox img {
+  max-height: 65vh;
+  border-radius: 6px;
+}
+
+.lightbox p {
+  color: var(--crem);
+  text-align: center;
+  margin: 0.8rem 0 0;
+}
+
+.lightbox button {
+  position: absolute;
+  background: rgba(246, 239, 230, 0.15);
+  color: var(--crem);
+  border: none;
+  font-size: 2rem;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.lightbox button:hover {
+  background: var(--teracota);
+}
+
+.lb-inchide {
+  top: 0.7rem;
+  right: 0.7rem;
+}
+
+.lb-stanga {
+  left: 0.5rem;
+  top: 50%;
+}
+
+.lb-dreapta {
+  right: 0.5rem;
+  top: 50%;
+}
+
+/* atelier */
+.pasi {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.pas {
+  display: flex;
+  gap: 1rem;
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.2rem;
+  box-shadow: 0 2px 8px rgba(59, 47, 42, 0.1);
+}
+
+.numar {
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--teracota);
+  color: #fff;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pas p {
+  margin-bottom: 0;
+}
+
+.materiale {
+  display: grid;
+  gap: 1rem;
+}
+
+/* despre */
+.membri {
+  display: grid;
+  gap: 1rem;
+}
+
+.membru {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.2rem;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(59, 47, 42, 0.1);
+}
+
+.initiale {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: var(--salvie);
+  color: #fff;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 0.8rem;
+}
+
+.hobby {
+  font-style: italic;
+  color: var(--maro);
+}
+
+.membru dl {
+  text-align: left;
+  margin: 1rem 0 0;
+  font-size: 0.95rem;
+}
+
+.membru dt {
+  font-weight: 700;
+  color: var(--maro);
+  float: left;
+  clear: left;
+  margin-right: 0.4rem;
+}
+
+.membru dd {
+  margin: 0 0 0.2rem;
+}
+
+.tabel-wrapper {
+  overflow-x: auto;
+  margin-top: 1.5rem;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 600px;
+  background: #fff;
+}
+
+th, td {
+  border: 1px solid var(--bej);
+  padding: 0.6rem 0.8rem;
+  text-align: left;
+}
+
+th {
+  background: var(--maro);
+  color: var(--crem);
+}
+
+/* contact */
+.contact {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.formular {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.2rem;
+  box-shadow: 0 2px 8px rgba(59, 47, 42, 0.1);
+}
+
+.camp {
+  margin-bottom: 1rem;
+}
+
+.camp label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  color: var(--maro);
+}
+
+.camp input,
+.camp textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid var(--salvie);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1rem;
+  background: var(--crem);
+}
+
+.camp input:focus,
+.camp textarea:focus {
+  outline: 2px solid var(--teracota);
+}
+
+.camp .eroare {
+  display: block;
+  color: #a3361f;
+  font-size: 0.85rem;
+  min-height: 1.1rem;
+}
+
+.mesaj-ok {
+  display: none;
+  margin-top: 1rem;
+  padding: 0.8rem 1rem;
+  background: #e4ebdc;
+  border-left: 4px solid var(--salvie);
+  border-radius: 4px;
+}
+
+.mesaj-ok.vizibil {
+  display: block;
+}
+
+.date-contact {
+  background: var(--bej);
+  border-radius: 10px;
+  padding: 1.2rem;
+}
+
+/* subsol */
+.footer {
+  background: var(--maro);
+  color: var(--crem);
+  text-align: center;
+  padding: 1.5rem 0;
+  font-size: 0.9rem;
+}
+
+.footer p {
+  margin: 0 0 0.4rem;
+}
+
+.footer a {
+  color: var(--bej);
+}
+
+@media (min-width: 600px) {
+  .container {
+    padding: 0 1.5rem;
+  }
+
+  h1 { font-size: 2.4rem; }
+
+  .carduri {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .previzualizare {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .galerie {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .materiale {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .membri {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .lb-stanga,
+  .lb-dreapta {
+    width: 52px;
+    height: 52px;
+  }
+}
+
+@media (min-width: 900px) {
+  .container {
+    max-width: 1100px;
+    padding: 0 2rem;
+  }
+
+  .hamburger {
+    display: none;
+  }
+
+  .nav {
+    display: block;
+    width: auto;
+    margin-top: 0;
+  }
+
+  .nav ul {
+    display: flex;
+    gap: 0.3rem;
+  }
+
+  .nav a {
+    border-bottom: none;
+    border-radius: 4px;
+    padding: 0.4rem 0.9rem;
+  }
+
+  .hero {
+    padding: 3.5rem 0;
+  }
+
+  .hero .container {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 3rem;
+  }
+
+  h1 { font-size: 2.8rem; }
+
+  .carduri {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .galerie {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .membri {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .contact {
+    grid-template-columns: 2fr 1fr;
+    align-items: start;
+  }
+
+  .sectiune {
+    padding: 3.5rem 0;
+  }
+}

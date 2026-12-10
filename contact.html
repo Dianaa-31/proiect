@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pagina de contact a proiectului Mâini Pricepute.">
+  <title>Contact - Mâini Pricepute</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <a href="index.html" class="logo">Mâini Pricepute</a>
+    <button class="hamburger" aria-label="Deschide meniul" aria-expanded="false" aria-controls="meniu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="meniu">
+      <ul>
+        <li><a href="index.html">Acasă</a></li>
+        <li><a href="galerie.html">Galerie</a></li>
+        <li><a href="atelier.html">Atelier</a></li>
+        <li><a href="despre.html">Despre noi</a></li>
+        <li><a href="contact.html" class="activ" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="titlu-pagina">
+    <div class="container">
+      <h1>Contact</h1>
+      <p>Ai o întrebare despre lucrările noastre? Scrie-ne câteva rânduri.</p>
+    </div>
+  </section>
+
+  <section class="sectiune">
+    <div class="container contact">
+      <div class="formular">
+        <form id="formular-contact" novalidate>
+          <div class="camp">
+            <label for="nume">Nume</label>
+            <input type="text" id="nume" name="nume">
+            <span class="eroare" id="eroare-nume"></span>
+          </div>
+          <div class="camp">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email">
+            <span class="eroare" id="eroare-email"></span>
+          </div>
+          <div class="camp">
+            <label for="mesaj">Mesaj</label>
+            <textarea id="mesaj" name="mesaj" rows="5"></textarea>
+            <span class="eroare" id="eroare-mesaj"></span>
+          </div>
+          <button type="submit" class="btn">Trimite mesajul</button>
+        </form>
+        <p class="mesaj-ok" id="mesaj-ok" role="status"></p>
+      </div>
+
+      <div class="date-contact">
+        <h3>Unde ne găsești</h3>
+        <p>Facultatea de Marketing</p>
+        <p>Academia de Studii Economice din București</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p>© 2026 Mâini Pricepute — proiect realizat de Diana Nicoleta Bacila, Iulia Elena Beceanu și Maria Adriana Barna</p>
+    <p><a href="despre.html">Despre noi</a></p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
